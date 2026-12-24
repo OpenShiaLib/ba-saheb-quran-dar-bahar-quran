@@ -1,0 +1,28 @@
+---
+slug: ba-saheb-quran-dar-bahar-quran
+source_id: "Tarid"
+source_key: "tarid-fa-ba-saheb-quran-dar-bahar-quran"
+title:
+  original: "با صاحب قرآن در بهار قرآن: ۳۰ جزء قرآن و اشارات مهدوی"
+  en: "With the Master of the Qur'an in the Spring of the Qur'an (30 Juz)"
+author:
+  original: "مجموعهٔ طرید (Tarid)"
+language: "fa"
+volume_count: 1
+license: free-publication (republished with permission of the collection owner)
+status: published
+source_frozen: true
+canonical_baseline: "canonical-v1"
+frozen_at: "2026-12-24"
+canonical_fingerprint: "91b2f8e2d8020afd8893656683092d2afd2100184a888e1d5a2e8ec4f2cc3664"
+outputs:
+  web: published   # Astro Starlight static site from content/
+  pdf: published   # ConTeXt LMTX printable PDF
+  epub: published  # EPUB 3
+  translations: published  # 12-language Eshia pipeline
+provenance:
+  origin: "Tarid"
+  collection_note: "Published from the Tarid (نشر طرید) collection (distinct from Ghaemiyeh digital library editions)."
+  source_format: "canonical-json"
+  archived_at: "2026-12-21"
+  source_files_kept_verbatim: false
